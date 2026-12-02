@@ -4,7 +4,7 @@ Set t_JobId before running. Run in a dedicated session: this script rolls back
 any pending work and commits the updates.
 -----------------------------------------------------------------------------*/
 declare
-  t_JobId api.pkg_Definition.udt_id := null;
+  t_JobId api.pkg_Definition.udt_id := 104559415;
   t_DocumentCount pls_integer := 0;
 begin
   api.pkg_LogicalTransactionUpdate.ResetTransaction();
